@@ -1,0 +1,322 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+		FA2A6C1D88FA82AD47E32CC1 /* ChartGalleryApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChartGalleryApp.swift; sourceTree = "<group>"; };
+
+		EF42E92400AB33B056B089D3 /* ChartGalleryApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA2A6C1D88FA82AD47E32CC1 /* ChartGalleryApp.swift */; };
+
+		D3D0DF2CC841EA9EB1D049D1 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+
+		1FF752B18F2C8D6DD934E45F /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3D0DF2CC841EA9EB1D049D1 /* ContentView.swift */; };
+
+		E05ECD349F75F914A709ECDB /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+
+		29EC76BA045F67BF2107CC6A /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = E05ECD349F75F914A709ECDB /* Models.swift */; };
+
+		570B9E30DD66A7CAB8935D1D /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+
+		BB781953F6FF22295C29B419 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 570B9E30DD66A7CAB8935D1D /* Theme.swift */; };
+
+		27B4F58D82C4F871A6326656 /* BasicCharts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BasicCharts.swift; sourceTree = "<group>"; };
+
+		126B429AE406DEDD4CEB60B3 /* BasicCharts.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27B4F58D82C4F871A6326656 /* BasicCharts.swift */; };
+
+		F7D9700F42721D9C1BF93210 /* TradingCharts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TradingCharts.swift; sourceTree = "<group>"; };
+
+		3B7DBBB585F097601053E137 /* TradingCharts.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7D9700F42721D9C1BF93210 /* TradingCharts.swift */; };
+
+		3D26A5E568B0BFF21B9DED90 /* DataScienceCharts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataScienceCharts.swift; sourceTree = "<group>"; };
+
+		FCA22B73336558702703FA71 /* DataScienceCharts.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3D26A5E568B0BFF21B9DED90 /* DataScienceCharts.swift */; };
+
+		8ACE797ADF135E69BFEDBFB6 /* BusinessCharts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BusinessCharts.swift; sourceTree = "<group>"; };
+
+		B3395557DC47300D1DC6F93A /* BusinessCharts.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8ACE797ADF135E69BFEDBFB6 /* BusinessCharts.swift */; };
+
+		71C562CA12637170FE3046D3 /* GalleryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GalleryView.swift; sourceTree = "<group>"; };
+
+		8C07A9A03685F0FB23A27615 /* GalleryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 71C562CA12637170FE3046D3 /* GalleryView.swift */; };
+
+		F6DC57B611A6E968B6A7DBBC /* ChartDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChartDetailView.swift; sourceTree = "<group>"; };
+
+		0DDB6DEE31680DE7F4F09D26 /* ChartDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6DC57B611A6E968B6A7DBBC /* ChartDetailView.swift */; };
+
+		8727D010C6E0D9495861CA6D /* TradingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TradingView.swift; sourceTree = "<group>"; };
+
+		9ECFC1468B98A9E458E86B21 /* TradingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8727D010C6E0D9495861CA6D /* TradingView.swift */; };
+
+		46D67348B330013A5C56AC80 /* DataScienceView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DataScienceView.swift; sourceTree = "<group>"; };
+
+		DADB95A063F203AFAD583371 /* DataScienceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46D67348B330013A5C56AC80 /* DataScienceView.swift */; };
+
+		B9502548F4AA9C5C05C21F95 /* GuideView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GuideView.swift; sourceTree = "<group>"; };
+
+		7916C800A4B2854A9E56620E /* GuideView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9502548F4AA9C5C05C21F95 /* GuideView.swift */; };
+
+		4E4D469AADFB00BA85873465 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+
+		B55CE9B3A265A9E6C628D1FD /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 4E4D469AADFB00BA85873465 /* Assets.xcassets */; };
+
+		F5BF48AA40CAD7891EB709FC /* ChartGallery.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ChartGallery.app; sourceTree = BUILT_PRODUCTS_DIR; };
+
+		369C23740F7E5D12F8EC3C11 /* Charts */ = {
+			isa = PBXGroup;
+			children = (
+				27B4F58D82C4F871A6326656 /* BasicCharts.swift */,
+				F7D9700F42721D9C1BF93210 /* TradingCharts.swift */,
+				3D26A5E568B0BFF21B9DED90 /* DataScienceCharts.swift */,
+				8ACE797ADF135E69BFEDBFB6 /* BusinessCharts.swift */,
+			);
+			path = Charts; sourceTree = "<group>";
+		};
+
+		D792C0B955B165029150ADCE /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				71C562CA12637170FE3046D3 /* GalleryView.swift */,
+				F6DC57B611A6E968B6A7DBBC /* ChartDetailView.swift */,
+				8727D010C6E0D9495861CA6D /* TradingView.swift */,
+				46D67348B330013A5C56AC80 /* DataScienceView.swift */,
+				B9502548F4AA9C5C05C21F95 /* GuideView.swift */,
+			);
+			path = Views; sourceTree = "<group>";
+		};
+
+		8AA191690230BE769DD8C52D /* ChartGallery */ = {
+			isa = PBXGroup;
+			children = (
+				FA2A6C1D88FA82AD47E32CC1 /* ChartGalleryApp.swift */,
+				D3D0DF2CC841EA9EB1D049D1 /* ContentView.swift */,
+				E05ECD349F75F914A709ECDB /* Models.swift */,
+				570B9E30DD66A7CAB8935D1D /* Theme.swift */,
+				369C23740F7E5D12F8EC3C11 /* Charts */,
+				D792C0B955B165029150ADCE /* Views */,
+				4E4D469AADFB00BA85873465 /* Assets.xcassets */,
+			);
+			path = ChartGallery; sourceTree = "<group>";
+		};
+
+		616B6CE6EE249B8B09121367 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F5BF48AA40CAD7891EB709FC /* ChartGallery.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+
+		63340ED95B0392082EF78689 = {
+			isa = PBXGroup;
+			children = (
+				8AA191690230BE769DD8C52D /* ChartGallery */,
+				616B6CE6EE249B8B09121367 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+
+		CC43B97CC8931396460DB41A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EF42E92400AB33B056B089D3 /* ChartGalleryApp.swift in Sources */,
+				1FF752B18F2C8D6DD934E45F /* ContentView.swift in Sources */,
+				29EC76BA045F67BF2107CC6A /* Models.swift in Sources */,
+				BB781953F6FF22295C29B419 /* Theme.swift in Sources */,
+				126B429AE406DEDD4CEB60B3 /* BasicCharts.swift in Sources */,
+				3B7DBBB585F097601053E137 /* TradingCharts.swift in Sources */,
+				FCA22B73336558702703FA71 /* DataScienceCharts.swift in Sources */,
+				B3395557DC47300D1DC6F93A /* BusinessCharts.swift in Sources */,
+				8C07A9A03685F0FB23A27615 /* GalleryView.swift in Sources */,
+				0DDB6DEE31680DE7F4F09D26 /* ChartDetailView.swift in Sources */,
+				9ECFC1468B98A9E458E86B21 /* TradingView.swift in Sources */,
+				DADB95A063F203AFAD583371 /* DataScienceView.swift in Sources */,
+				7916C800A4B2854A9E56620E /* GuideView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+
+		FCA2F2369A5CCBFF3D86A4D1 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+
+		863F82FCA09BF01DCC57E36F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B55CE9B3A265A9E6C628D1FD /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+
+		42AEFBAE01D2DFD981F7DA7D /* ChartGallery */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3F4B69E1C2D7780B6DE87DC8 /* Build configuration list for PBXNativeTarget "ChartGallery" */;
+			buildPhases = (
+				CC43B97CC8931396460DB41A /* Sources */,
+				FCA2F2369A5CCBFF3D86A4D1 /* Frameworks */,
+				863F82FCA09BF01DCC57E36F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ChartGallery;
+			productName = ChartGallery;
+			productReference = F5BF48AA40CAD7891EB709FC /* ChartGallery.app */;
+			productType = "com.apple.product-type.application";
+		};
+
+		46F86FAA6BBF9AC94A7E4595 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					42AEFBAE01D2DFD981F7DA7D = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = 1EA27E9E5E6EF12D4FFF00B1 /* Build configuration list for PBXProject "ChartGallery" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 63340ED95B0392082EF78689;
+			productRefGroup = 616B6CE6EE249B8B09121367 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				42AEFBAE01D2DFD981F7DA7D /* ChartGallery */,
+			);
+		};
+
+		B6BC5B3A7AC9DE58CB2049C8 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+
+		4DEC38D21B0CA86908557A82 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				ONLY_ACTIVE_ARCH = NO;
+				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				ENABLE_NS_ASSERTIONS = NO;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+
+		AF60A08AE470352F8E3124FF /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = "";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.eminentrahul.ChartGallery;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+
+		34119B625F46DF32F09D320B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = "";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.eminentrahul.ChartGallery;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+
+		1EA27E9E5E6EF12D4FFF00B1 /* Build configuration list for PBXProject "ChartGallery" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B6BC5B3A7AC9DE58CB2049C8 /* Debug */,
+				4DEC38D21B0CA86908557A82 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+
+		3F4B69E1C2D7780B6DE87DC8 /* Build configuration list for PBXNativeTarget "ChartGallery" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AF60A08AE470352F8E3124FF /* Debug */,
+				34119B625F46DF32F09D320B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+	};
+	rootObject = 46F86FAA6BBF9AC94A7E4595 /* Project object */;
+}
