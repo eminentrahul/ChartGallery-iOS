@@ -55,8 +55,10 @@
 		DADB95A063F203AFAD583371 /* DataScienceView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 46D67348B330013A5C56AC80 /* DataScienceView.swift */; };
 
 		B9502548F4AA9C5C05C21F95 /* GuideView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GuideView.swift; sourceTree = "<group>"; };
+		7384CBEDBDA21530562F1187 /* PlaygroundView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaygroundView.swift; sourceTree = "<group>"; };
 
 		7916C800A4B2854A9E56620E /* GuideView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B9502548F4AA9C5C05C21F95 /* GuideView.swift */; };
+		947D870ADFB9AEA00571FBAF /* PlaygroundView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7384CBEDBDA21530562F1187 /* PlaygroundView.swift */; };
 
 		4E4D469AADFB00BA85873465 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 
@@ -83,6 +85,7 @@
 				8727D010C6E0D9495861CA6D /* TradingView.swift */,
 				46D67348B330013A5C56AC80 /* DataScienceView.swift */,
 				B9502548F4AA9C5C05C21F95 /* GuideView.swift */,
+				7384CBEDBDA21530562F1187 /* PlaygroundView.swift */,
 			);
 			path = Views; sourceTree = "<group>";
 		};
@@ -136,6 +139,7 @@
 				9ECFC1468B98A9E458E86B21 /* TradingView.swift in Sources */,
 				DADB95A063F203AFAD583371 /* DataScienceView.swift in Sources */,
 				7916C800A4B2854A9E56620E /* GuideView.swift in Sources */,
+				947D870ADFB9AEA00571FBAF /* PlaygroundView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};

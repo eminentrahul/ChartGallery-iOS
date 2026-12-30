@@ -23,7 +23,10 @@ to read it**, and **how it's built** (Swift Charts mark or custom SwiftUI).
 ## ✨ Features
 
 - **30 chart types** across 4 categories — Basics, Trading, Data Science, Business & Product
-- **4 tabs**: Gallery (searchable catalogue), Trading dashboard, Data Science dashboard, and a **"Which Chart?" guide** that maps questions ("Where do users drop off?") to the right chart
+- **5 tabs**: Gallery (searchable catalogue), Trading dashboard, Data Science dashboard, **Playground**, and a **"Which Chart?" guide** that maps questions ("Where do users drop off?") to the right chart
+- **🎛️ Chart Playground**: edit values with sliders (add/remove points, rename labels), switch between 8 chart types (line, area, bar, h-bar, pie, donut, lollipop, step), pick a colour, toggle smooth curves / value labels / grid, load presets (Revenue, Stock price, Screen time, Portfolio), randomize — and copy the **generated Swift Charts code** for your exact setup
+
+<p align="center"><img src="Screenshots/05-playground.svg" width="230" alt="Chart Playground — sliders edit the data and the bar chart redraws live, with total/average/max/change stats"></p>
 - **Detail screen per chart**: live chart + *Best for* / *Used in* / *How to read it* / *Built with*
 - **Interactive touches**: drag across the candlestick chart to inspect OHLC values; drag the gauge slider and watch the needle move
 - **Native only** — Swift Charts where it fits, custom `Canvas` / `Path` where it doesn't (candlesticks, radar, Sankey, treemap…). Zero third-party dependencies
@@ -94,7 +97,7 @@ No packages to install, no API keys, no backend — all sample data is built in
 ```
 ChartGallery/
 ├── ChartGalleryApp.swift      # @main entry
-├── ContentView.swift          # TabView: Gallery · Trading · Data Science · Guide
+├── ContentView.swift          # TabView: Gallery · Trading · Data Science · Playground · Guide
 ├── Models.swift               # Chart catalogue metadata + sample data
 ├── Theme.swift                # Colours, palette, card style
 ├── Charts/
@@ -107,6 +110,7 @@ ChartGallery/
     ├── ChartDetailView.swift  # Live chart + explanation cards
     ├── TradingView.swift      # Mini trading dashboard
     ├── DataScienceView.swift  # Analyst's dashboard
+    ├── PlaygroundView.swift   # Edit data, switch chart type, copy generated code
     └── GuideView.swift        # "Which chart should I use?"
 Screenshots/                   # README screenshots (SVG, generated)
 tools/generate_screenshots.py  # Regenerates the screenshots
@@ -121,7 +125,7 @@ tools/generate_screenshots.py  # Regenerates the screenshots
 ## 🗺️ Roadmap
 
 - [ ] Live data mode (plug in a real stock / analytics API)
-- [ ] Chart playground — edit values and watch the chart redraw
+- [x] Chart playground — edit values and watch the chart redraw
 - [ ] Export chart as image / share sheet
 - [ ] More types: sunburst, chord, violin, Gantt, calendar heatmap
 

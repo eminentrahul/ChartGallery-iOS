@@ -65,11 +65,11 @@ def smooth_path(points):
 
 
 def phone(title, active_tab, body):
-    tabs = ["Gallery", "Trading", "Data Science", "Guide"]
+    tabs = ["Gallery", "Trading", "Data", "Playground", "Guide"]
     tab_svg = [rrect(0, H - 84, W, 84, 0, "#FFFFFF", 0.96),
                f'<rect x="0" y="{H-84}" width="{W}" height="1" fill="#DDDDE3"/>']
     for i, name in enumerate(tabs):
-        cx = W * (i + 0.5) / 4
+        cx = W * (i + 0.5) / len(tabs)
         color = ACCENT if i == active_tab else "#9A9AA5"
         iy = H - 66
         if i == 0:      # grid
@@ -79,6 +79,11 @@ def phone(title, active_tab, body):
         elif i == 2:    # scatter dots
             tab_svg.append("".join(f'<circle cx="{cx+dx}" cy="{iy+dy}" r="3.2" fill="{color}"/>'
                                    for dx, dy in [(-10, 16), (-4, 10), (2, 13), (8, 5), (12, 8)]))
+        elif i == 3:    # sliders
+            for j, knob in enumerate([-6, 5, -2]):
+                ly = iy + 3 + j * 8
+                tab_svg.append(f'<line x1="{cx-12}" y1="{ly}" x2="{cx+12}" y2="{ly}" stroke="{color}" stroke-width="2.5" stroke-linecap="round"/>')
+                tab_svg.append(f'<circle cx="{cx+knob}" cy="{ly}" r="3.6" fill="{color}"/>')
         else:
             tab_svg.append(text(cx, iy + 19, "?", 21, color, 700, "middle"))
         tab_svg.append(text(cx, H - 28, name, 10, color, 600 if i == active_tab else 400, "middle"))
@@ -311,11 +316,56 @@ def funnel_detail():
     return phone("Funnel Chart", 0, "".join(body))
 
 
+
+# ---------------------------------------------------------------- playground
+def playground():
+    body = [text(24, 112, "Edit values — chart redraws live", 13, SUB)]
+    # chart card (bar)
+    body.append(card(24, 128, W - 48, 248))
+    values = [("Jan", 42), ("Feb", 55), ("Mar", 48), ("Apr", 70), ("May", 66), ("Jun", 82)]
+    for i, (label, v) in enumerate(values):
+        bx = 52 + i * 50
+        bh = v * 2.05
+        body.append(rrect(bx, 330 - bh, 32, bh, 6, ACCENT, 0.92))
+        body.append(text(bx + 16, 322 - bh, str(v), 11, SUB, 700, "middle"))
+        body.append(text(bx + 16, 352, label, 11, SUB, 400, "middle"))
+    # stats row
+    stats = [("363", "Total"), ("60.5", "Average"), ("82", "Max"), ("+95%", "Change")]
+    for i, (value, label) in enumerate(stats):
+        sx = 24 + i * 88
+        body.append(card(sx, 390, 78, 58))
+        body.append(text(sx + 39, 416, value, 16, GREEN if label == "Change" else INK, 800, "middle"))
+        body.append(text(sx + 39, 436, label, 10, SUB, 400, "middle"))
+    # chart type chips
+    body.append(text(24, 478, "Chart type", 15, INK, 700))
+    chips = ["Line", "Area", "Bar", "Pie", "Donut"]
+    cx = 24
+    for chip in chips:
+        w = 26 + len(chip) * 8
+        active = chip == "Bar"
+        body.append(rrect(cx, 490, w, 34, 17, ACCENT if active else CARD))
+        body.append(text(cx + w / 2, 512, chip, 13, "#FFFFFF" if active else INK, 700, "middle"))
+        cx += w + 8
+    # data sliders
+    body.append(card(24, 538, W - 48, 198))
+    body.append(text(42, 566, "Data", 15, INK, 700))
+    body.append(text(W - 42, 566, "Randomize · Reset", 11.5, ACCENT, 700, "end"))
+    for i, (label, v) in enumerate(values[:4]):
+        sy = 596 + i * 36
+        body.append(rrect(42, sy - 14, 46, 26, 6, BG))
+        body.append(text(65, sy + 4, label, 12, INK, 700, "middle"))
+        body.append(rrect(104, sy - 3, 196, 6, 3, "#E3E3EA"))
+        body.append(rrect(104, sy - 3, 196 * v / 100, 6, 3, ACCENT))
+        body.append(f'<circle cx="{104 + 196 * v / 100:.0f}" cy="{sy}" r="11" fill="#FFFFFF" stroke="#DDDDE3"/>')
+        body.append(text(330, sy + 5, str(v), 13, INK, 700, "middle"))
+    return phone("Playground", 3, "".join(body))
+
 SCREENS = {
     "01-gallery.svg": gallery,
     "02-trading.svg": trading,
     "03-data-science.svg": data_science,
     "04-funnel-detail.svg": funnel_detail,
+    "05-playground.svg": playground,
 }
 
 if __name__ == "__main__":

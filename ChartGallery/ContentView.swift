@@ -12,6 +12,9 @@ struct ContentView: View {
             DataScienceView()
                 .tabItem { Label("Data Science", systemImage: "function") }
 
+            PlaygroundView()
+                .tabItem { Label("Playground", systemImage: "slider.horizontal.3") }
+
             GuideView()
                 .tabItem { Label("Guide", systemImage: "questionmark.circle.fill") }
         }
